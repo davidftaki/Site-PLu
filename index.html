@@ -1,0 +1,175 @@
+<!Doctype html>
+<html lang="fr">
+<head>
+    <title>PHILIP LEMON</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet"  href="style.css">
+    <script src="script.js"  async></script>
+</head>
+<body>
+
+    <header id="header">
+        <div id="Bio">
+           <h2 style="color : white;">PHILIP LEMON UNIVERSITY</h2> 
+        </div>
+        <div id="nav">
+            <ul>
+                <li><a href="index.html">Acceuil</a></li>
+                <li><a href="#bi">Organisation...</a></li>
+                <li><a href="#Sc">Souscrire...</a></li>
+                <li><a href="#foot">Contact</a></li>
+                
+            </ul>
+        </div>
+
+        <input type="checkbox" id="menu-toggle" hidden/>
+
+        <label for="menu-toggle" id="lb">
+            <img src="RWD-white.jpg" width="20px" height="20px">
+        </label>
+
+    </header>
+
+<center>
+
+    <div id="cont0">
+
+        
+        <div id="photo">
+            <img src="A.jpg" id="img1">
+        </div>
+        
+
+        <div id="prop">
+        L'universiter philip lemon est une institution siuee 
+        dans la ville de lubumbashi , malgre le cadre universitaire 
+        elle vise fondamentalement l'evangelisation , 
+        et la formation des futures cadres dans un environnement purement chretien 
+        </div>
+
+    </div>
+
+    <h1 id="bi">Organisation</h1>
+
+     <div id="cont0">
+
+        
+        <div id="photo1">
+            <img src="affiche.jpg" id="img"  width="100%" height="100%">
+        </div>
+        
+
+        <div id="prop1">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit.
+             Amet minima suscipit dicta quidem rerum voluptates,
+              repudiandae necessitatibus incidunt expedita voluptate
+               cumque dolorum blanditiis.
+             Eaque, veritatis libero. Officia unde delectus excepturi.
+        </div>
+
+    </div>
+
+     <div id="cont0">
+
+        
+         <div id="photo1">
+            <img src="group2.jpg" id="img"  width="100%" height="100%">
+        </div>
+        
+
+        <div id="prop1">
+             Lorem ipsum dolor, sit amet consectetur adipisicing elit. 
+             Dicta quos iure tenetur quia! Ut, esse voluptatum aliquid,
+              dolores nulla aut facilis ab impedit nostrum cupiditate 
+              deserunt minima laborum tenetur tempora.     
+        </div>
+
+    </div>
+
+     <div id="cont0">
+
+        
+       <div id="photo1">
+            <img src="groupe1.jpg" id="img"  width="100%" height="100%">
+        </div>
+        
+
+        <div id="prop1">
+               Lorem ipsum dolor sit amet consectetur, adipisicing elit. 
+               Labore exercitationem illum quam at tempora eaque doloribus 
+               cum laboriosam quod dignissimos autem vitae saepe, 
+               reprehenderit eveniet quasi aut cupiditate sit ipsum?  
+        </div>
+
+    </div>
+       <br>
+       <br>
+       <br>
+    <center>
+        <h2 id="Sc">Souscrire</h2>
+    
+    <form action="#"  method="post" class="form0">
+
+        <center>
+
+        <input type="text"  placeholder="Nom..." class="form1" id="from1" required>
+        <br>
+        <input type="text"  placeholder="Post-nom..." class="form1" id="from2" required> 
+        <br>
+        <input type="tel" placeholder="Phone..." class="form1" id="from3" required>
+        <br>
+        <input type="email" placeholder="Email..." class="form1" id="from4" required>
+        <br>
+        <input type="submit" value="Envoyer" class="form1" id="from5" required  style="background-color: gold;">
+
+      </center>
+
+    </form>
+    
+    </center>
+    
+
+    <footer id="foot">
+        
+        <center><center><h1>Contact</h1></center>
+        <div id="cont2">
+            <a href="#"><img src="email.png" width="150px" height="150px" class="img-foot"></a>
+            <a href="https://wa.me/243971866834"><img src="hat2.png" width="200px" height="200px" class="img-foot"></a>
+        </div>
+              <br><br>
+               © Copyright 2025
+        </center>
+    </footer>
+</center>
+
+<script>
+
+let menuVisible = document.getElementById("lb");
+
+let ul = document.querySelector("ul");
+
+let b = document.body;
+
+window.addEventListener("load",()=>{
+
+
+   if(window.innerWidth < 800){
+
+    menuVisible.addEventListener("click",()=>{
+
+        ul.style.display = "block";
+
+        ul.addEventListener("click",()=>{
+
+            ul.style.display = "none";
+
+        });
+
+    });
+   }
+
+});
+
+</script>
+</body>
+</html>
